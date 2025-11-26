@@ -1,0 +1,19 @@
+[package]
+name = "control_project"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+cortex-m = "0.7"
+cortex-m-rt = "0.7"
+embedded-hal = "1.0"
+nb = "1"
+panic-halt = "1.0"
+defmt="1.0.1"
+defmt-rtt="1.0"
+panic-probe={version="1.0",features=["print-defmt"]}
+fugit="0.3.9"
+
+stm32f4xx-hal={version="0.23.0",features=["stm32f407"]}
+
+cortex-m-rtic="1.1.4"
